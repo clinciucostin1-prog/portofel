@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b0f17">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Portofel">
+<meta name="format-detection" content="telephone=no">
+<title>Portofel</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="top"></div>
+  <main id="main"></main>
+  <nav id="tabbar">
+    <button data-tab="home" class="tab"><span class="ti">🏠</span><span>Acasă</span></button>
+    <button data-tab="history" class="tab"><span class="ti">📜</span><span>Istoric</span></button>
+    <button data-action="open-add" class="tab add-tab" aria-label="Adaugă"><span class="plus">+</span></button>
+    <button data-tab="reports" class="tab"><span class="ti">📊</span><span>Rapoarte</span></button>
+    <button data-tab="more" class="tab"><span class="ti">☰<i class="dot" id="moreDot" hidden></i></span><span>Mai mult</span></button>
+  </nav>
+</div>
+<div id="sheetWrap" hidden><div id="sheetBg" data-action="close-sheet"></div><div id="sheet"></div></div>
+<div id="toast" hidden></div>
+<div id="tip" hidden></div>
+<div id="guard" hidden></div>
+<script src="js/util.js"></script>
+<script src="js/store.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/sheets.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
